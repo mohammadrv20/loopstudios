@@ -1,0 +1,218 @@
+html {
+    font-size: 62.5%;
+    background-color: white;
+}
+
+body {
+    margin: 0;
+
+}
+
+header {
+    position: relative;
+    background-image: url(./images/desktop/image-hero.jpg);
+    background-size: 100%;
+    height: 68rem;
+    background-blend-mode: hard-light;
+    background-repeat: no-repeat;
+}
+
+header::before {
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.header-bar {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.hero-image {
+    margin: 0;
+    width: 100%;
+    position: absolute;
+    filter: brightness(60%);
+}
+
+.ancers {
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    gap: 3rem;
+    margin-right: 18rem;
+
+
+}
+
+.header-bar a {
+    color: white;
+    font-size: 1.7rem;
+    text-decoration: none;
+    margin-top: 6rem;
+    font-family: "Alata", sans-serif;
+}
+
+.header-logo {
+    margin-left: 18rem;
+    margin-top: 6rem;
+}
+
+.header-box {
+    position: absolute;
+    height: 28rem;
+    width: 68rem;
+    border: 0.25rem solid white;
+    left: 18rem;
+    top: 25rem;
+}
+
+.header-box>p {
+    color: white;
+    text-align: left;
+    padding-left: 4rem;
+    font-size: 7rem;
+    margin-top: 3rem;
+    font-weight: 300;
+    font-family: "Josefin Sans", sans-serif;
+    text-transform: uppercase;
+}
+
+.body-img {
+    margin-top: 12rem;
+    margin-left: 18rem;
+}
+
+article {
+    position: relative;
+    margin-bottom: 12rem;
+}
+
+.body-box {
+    position: absolute;
+    top: 32rem;
+    left: 74rem;
+    background-color: white;
+    box-shadow: 0rem 0rem 0.1rem 0rem white;
+    height: 30rem;
+    width: 60rem;
+}
+
+.body-box>p {
+    margin-top: 10rem;
+    font-family: "Alata", sans-serif;
+    text-align: left;
+    font-size: 1.5rem;
+    margin-left: 7em;
+    line-height: 2.5rem;
+    color: hsl(0, 0%, 43%);
+
+}
+
+.body-box>p>span {
+    padding-bottom: 5rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 4.5rem;
+    line-height: 4rem;
+    font-weight: 300;
+    text-transform: uppercase;
+    color: black;
+}
+
+h1 {
+    margin-top: 13rem;
+    margin-left: 18rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 4rem;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.image-area {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.image-button {
+    font-size: 1.5rem;
+    height: 3.5rem;
+    width: 13rem;
+    margin-top: 13rem;
+    margin-right: 27rem;
+    background-color: white;
+    border: 0.2rem solid rgb(89, 89, 89);
+    font-family: "Alata", sans-serif;
+    letter-spacing: 0.4rem;
+}
+
+.images {
+    display: grid;
+    width: 60rem;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 3rem;
+    row-gap: 3rem;
+    margin-left: 18rem;
+    margin-top: 8rem;
+}
+
+footer {
+    position: relative;
+    background-color: black;
+    width: 100%;
+    height: 18rem;
+}
+
+.first-footer-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.social-logos {
+    margin-right: 20rem;
+    margin-top: 5rem;
+}
+
+.last-logo {
+    margin-left: 20rem;
+    height: 2.5rem;
+    margin-top: 5rem;
+}
+
+.social-logos>img {
+    margin: 0.7rem;
+}
+
+
+
+.footer-ancers {
+    margin-left: 18rem;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: row;
+}
+
+.footer-ancers>a {
+    padding: 0rem 2rem;
+    color: rgb(175, 175, 175);
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-family: "Alata", sans-serif;
+}
+
+.last-para {
+    color: rgb(131, 131, 131);
+    font-size: 1.5rem;
+    font-family: "Alata", sans-serif;
+    position: absolute;
+    right: 19rem;
+    top: 9rem;
+
+}
